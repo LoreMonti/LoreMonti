@@ -1,6 +1,6 @@
 ## Lorenzo Monti
 
-**Computational physicist — physics-informed machine learning for orbital dynamics
+**Computational physicist — machine learning and simulation for space engineering 
 and physical systems.**
 
 MSc in Physics (Theoretical Physics and Astrophysics), University of Turin —
