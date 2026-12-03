@@ -1,6 +1,6 @@
 ## Lorenzo Monti
 
-**Computational physicist — machine learning and simulation for space engineering 
+**Computational physicist — machine learning and simulation for space engineering
 and physical systems.**
 
 MSc in Physics (Theoretical Physics and Astrophysics), University of Turin —
@@ -10,19 +10,20 @@ Horizons ephemerides, it kept the position error over one orbit below 1% and
 generalised to spacecraft unseen in training (0.03%–0.67%); a paper on that
 work is in preparation.
 
-My research question is a sharper version of the same one: can a learned
-model recover *physics* rather than interpolate data? In one project, a Fourier
-Neural Operator trained on a band of parameter space that deliberately excludes
-the magnetic stabilization threshold of a Kelvin–Helmholtz instability
-reconstructs the growth-rate curve inside that unseen band and assigns the
-correct stability verdict to 97% of held-out runs. In my latest ones, a PPO agent
-learns an orbital rendezvous from scratch and is held against the classical
-controllers on starting points it never saw, and a reusable booster is landed
-in Simulink under thrust, wind and sensor errors the guidance does not know about.
+What ties my projects together is one question: can a learned model recover
+*physics* rather than interpolate data, and can its answer be trusted? I test
+it across different families of methods: neural operators that must find a
+stability threshold they never saw in training, reinforcement-learning agents
+held against classical controllers on unseen starting points, and, in my
+current project, simulation-based Bayesian inference that must give calibrated
+uncertainties, not just a best guess.
 
-I build simulators from first principles and validate them against reference
-data — not notebooks, but tested packages with CI, C++ kernels where speed
-matters, and physics-validation suites.
+The applications are mostly in space engineering (guidance and control, orbit
+determination, mission analysis), but the same toolkit carries over to other
+physical systems, from fusion plasmas to race strategy. I build simulators from
+first principles and validate them against reference data: not notebooks, but
+tested packages with CI, C++ kernels where speed matters, and
+physics-validation suites.
 
 ---
 
@@ -30,6 +31,7 @@ matters, and physics-validation suites.
 
 | Project | What it is |
 |---|---|
+| **[Interstellar_Intercept](https://github.com/LoreMonti/Interstellar_Intercept)** *(in progress)* | When an interstellar object is discovered, can we still reach it? From the first nights of telescope data, classical orbit determination and neural simulation-based inference estimate a calibrated orbit posterior, the probability of a feasible intercept, and whether to launch now or wait for more data. The simulator reproduces JPL Horizons for 1I/'Oumuamua to 0.03 arcsec. |
 | **[Booster_Landing](https://github.com/LoreMonti/Booster_Landing)** | Powered descent of a reusable first stage in Simulink: 3-DOF plant, gimbal attitude loop, hoverslam guidance under a 40 % minimum throttle, PD versus LQR lateral control. 1000 of 1000 Monte Carlo landings meet the touchdown requirements; 99th-percentile miss 1.9 m. |
 | **[Orbital_Rendezvous](https://github.com/LoreMonti/Orbital_Rendezvous)** | Docking a chaser spacecraft in the Clohessy–Wiltshire frame, held against LQR and the classical V-bar procedure on 200 unseen starts. A PPO agent docks 199 of 200; through a narrow docking port, a planner tracking exact manoeuvres docks 198 of 200 on 1.11 m/s. |
 | **[MHD_Neural_Operator](https://github.com/LoreMonti/MHD_Neural_Operator)** | Fourier Neural Operator surrogate for a magnetized Kelvin–Helmholtz instability, trained on a from-scratch pseudo-spectral MHD solver. On a held-out band around the magnetic stabilization threshold, it gives the correct stability verdict for 97 % of runs. |
@@ -44,8 +46,9 @@ matters, and physics-validation suites.
 
 ### Interests
 
-Reinforcement learning and classical control for guidance and landing · orbit propagation and determination · space situational awareness and debris · thermospheric density and satellite drag · physics-informed neural networks and
-neural operators · scientific machine learning
+**Machine learning**: scientific machine learning · probabilistic and simulation-based inference · uncertainty quantification · reinforcement learning · neural operators and physics-informed networks
+
+**Space engineering**: guidance, navigation and control · orbit determination and propagation · mission analysis · space situational awareness and debris
 
 ### Tools
 
@@ -53,6 +56,6 @@ Python (PyTorch, TensorFlow, Stable-Baselines3, Gymnasium, NumPy/SciPy) · MATLA
 
 ---
 
-Open to PhD and R&D positions in machine learning for astrodynamics and space systems, and to a six-month internship (April–September 2027) in GNC, flight dynamics or mission analysis.
+Open to PhD, R&D and industry positions in machine learning and space engineering, and to a six-month internship (April–September 2027) in GNC, flight dynamics, mission analysis or applied machine learning.
 
 [LinkedIn](https://www.linkedin.com/in/lorenzo-monti00) · monti.lorenzo00@gmail.com
