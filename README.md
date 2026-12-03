@@ -1,29 +1,12 @@
 ## Lorenzo Monti
 
-**Computational physicist — machine learning and simulation for space engineering
-and physical systems.**
+**Computational physicist — machine learning and simulation for space engineering.**
 
-MSc in Physics (Theoretical Physics and Astrophysics), University of Turin —
-110 cum laude. My thesis applied physics-informed neural networks to
-multi-regime satellite orbit propagation, from LEO to GEO: trained on JPL
-Horizons ephemerides, it kept the position error over one orbit below 1% and
-generalised to spacecraft unseen in training (0.03%–0.67%); a paper on that
-work is in preparation.
-
-What ties my projects together is one question: can a learned model recover
-*physics* rather than interpolate data, and can its answer be trusted? I test
-it across different families of methods: neural operators that must find a
-stability threshold they never saw in training, reinforcement-learning agents
-held against classical controllers on unseen starting points, and, in my
-current project, simulation-based Bayesian inference that must give calibrated
-uncertainties, not just a best guess.
-
-The applications are mostly in space engineering (guidance and control, orbit
-determination, mission analysis), but the same toolkit carries over to other
-physical systems, from fusion plasmas to race strategy. I build simulators from
-first principles and validate them against reference data: not notebooks, but
-tested packages with CI, C++ kernels where speed matters, and
-physics-validation suites.
+- **Now** — Second-level Master in Mathematical and Physical Methods for Space Sciences, University of Turin (2026–27).
+- **Background** — MSc in Physics (Theoretical Physics and Astrophysics), University of Turin, 110 cum laude, with an Erasmus semester at the University of Zaragoza.
+- **Industry thesis** — Physics-informed neural networks for satellite orbit propagation from LEO to GEO, developed with a space-AI company in Turin on a shared codebase: below 1% position error over one orbit, also on spacecraft unseen in training. Paper in preparation.
+- **Fields** — Space engineering (guidance and control, landing, orbit determination, mission analysis) and other physical systems, from fusion plasmas to race strategy.
+- **Method** — Simulators built from first principles and checked against reference data (JPL Horizons, ITER, closed-form solutions) and classical baselines; learned models tested on whether they recover the physics rather than fit data. Python, C++ and MATLAB/Simulink, with tests and CI.
 
 ---
 
