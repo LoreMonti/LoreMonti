@@ -16,6 +16,8 @@
 
 **Space engineering**: guidance, navigation and control · orbit determination and propagation · mission analysis · space situational awareness and debris
 
+---
+
 ### Tools
 
 Python (PyTorch, TensorFlow, Stable-Baselines3, Gymnasium, NumPy/SciPy) · MATLAB/Simulink · C++ · LaTeX · Git, GitHub Actions
